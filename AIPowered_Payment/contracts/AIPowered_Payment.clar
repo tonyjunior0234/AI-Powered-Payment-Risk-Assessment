@@ -171,7 +171,6 @@
        total-weight)
   )
 )
-
 (define-private (get-risk-level (score uint))
   (if (<= score (var-get risk-threshold-low))
     RISK-LOW
