@@ -180,7 +180,6 @@
     )
   )
 )
-
 (define-private (update-user-profile-after-payment 
   (user principal) (amount uint) (success bool))
   (let (
