@@ -212,7 +212,6 @@
 )
 
 ;; Public Functions
-
 (define-public (deposit (amount uint))
   (let (
     (current-balance (default-to u0 (map-get? user-balances tx-sender)))
