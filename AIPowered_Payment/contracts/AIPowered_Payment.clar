@@ -267,7 +267,6 @@
     })
   )
 )
-
 (define-public (execute-payment (payment-id uint))
   (let (
     (payment-data (unwrap! (map-get? payment-requests payment-id) ERR-NOT-FOUND))
