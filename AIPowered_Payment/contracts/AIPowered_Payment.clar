@@ -296,7 +296,6 @@
     (ok { payment-id: payment-id, amount: amount, status: "completed" })
   )
 )
-
 (define-public (update-risk-factor 
   (factor-name (string-ascii 32)) (weight uint) (enabled bool) (threshold uint))
   (begin
