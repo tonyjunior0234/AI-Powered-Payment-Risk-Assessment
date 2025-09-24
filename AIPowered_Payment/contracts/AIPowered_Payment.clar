@@ -306,7 +306,6 @@
     (ok true)
   )
 )
-
 (define-public (set-risk-thresholds (low uint) (high uint))
   (begin
     (asserts! (is-eq tx-sender CONTRACT-OWNER) ERR-OWNER-ONLY)
